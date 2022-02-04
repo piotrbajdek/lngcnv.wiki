@@ -57,3 +57,6 @@ https://crates.io/crates/lngcnv
 
 # USAGE
 ![help-languages](https://i.postimg.cc/WbnzqmCK/help-languages.png)
+
+# EXAMPLES
+![ipalat-ortqwe](https://i.postimg.cc/0ynV443f/ipalat-ortqwe.png)
