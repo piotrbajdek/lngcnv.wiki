@@ -54,3 +54,6 @@ _sudo cp lngcnv /usr/bin/_
 
 # LNGCNV ON CRATES.IO
 https://crates.io/crates/lngcnv
+
+# USAGE
+![help-languages](https://i.postimg.cc/WbnzqmCK/help-languages.png)
