@@ -72,7 +72,7 @@ _sudo cp lngcnv /usr/bin/_
 https://crates.io/crates/lngcnv
 
 # USAGE
-![help-languages]()
+![help-languages](https://i.postimg.cc/sX7LJRhh/help-languages.png)
 
 # EXAMPLES
 ![ipalat-ortqwe](https://i.postimg.cc/0ynV443f/ipalat-ortqwe.png)
