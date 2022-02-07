@@ -79,6 +79,9 @@ The best place to ask questions or share ideas on lngcnv:
 https://github.com/piotrbajdek/lngcnv/discussions
 
 # LNGCNV ON CRATES.IO
+
+The Rust community’s crate registry
+
 https://crates.io/crates/lngcnv
 
 # USAGE
