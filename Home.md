@@ -75,4 +75,4 @@ https://crates.io/crates/lngcnv
 ![help-languages](https://i.postimg.cc/sX7LJRhh/help-languages.png)
 
 # EXAMPLES
-![ipalat-ortqwe](https://i.postimg.cc/0ynV443f/ipalat-ortqwe.png)
+![ipalat-ortque](https://i.postimg.cc/yxWZH7yJ/ipalat-ortque.png)
