@@ -92,4 +92,4 @@ https://crates.io/crates/lngcnv
 ![help](https://i.postimg.cc/d0Sk0rJH/help.png)
 
 # EXAMPLES
-![ipalat-ortque](https://i.postimg.cc/yxWZH7yJ/ipalat-ortque.png)
+![ipalat](https://i.postimg.cc/4y1XYRzf/lat.png)
