@@ -1,5 +1,3 @@
-# WHAT IS LNGCNV
-
 'lngcnv' may stand for _'language converter'_, _'linguistic converter'_, _'lenguaje convertido'_, and the like.
 
 lngcnv constitutes a set of linguistic tools which allow **(a)** displaying pronunciation of a phrase and **(b)** converting between different (e.g., regional) norms of orthography when a word or some piece of text is provided as an argument directly from the command line.
@@ -22,7 +20,9 @@ Multiple modern and ancient languages are (projected to be) supported.
 
 – Pronunciation of the Polish Language (Częstochowa)
 
-**4. Quechua:** orthography
+**4. Quechua:** pronunciation & orthography
+
+– Pronunciation of Ayacucho Quechua (Wanta)
 
 – Transcribe between the trivocalic and the pentavocalic orthographies
 
@@ -32,7 +32,7 @@ Multiple modern and ancient languages are (projected to be) supported.
 
 – Four distinct orthographies (Brazil; Colombia; Peru–ILV; Peru–FORMABIAP)
 
-Support for more languages, including the pronunciation of **English**, **Spanish**, **Ayacucho Quechua**, is under development.
+Support for more languages, including the pronunciation of **English** and **Spanish**, is under development.
 
 # INSTALLATION ON LINUX
 
@@ -40,7 +40,7 @@ Support for more languages, including the pronunciation of **English**, **Spanis
 
 **1.** Install from crates.io by the use of cargo:
 
-_cargo install lngcnv --version 1.1.0_
+_cargo install lngcnv --version 1.2.0_
 
 By default, the file will be downloaded to .cargo/bin/, a hidden folder in your home directory.
 
@@ -89,7 +89,7 @@ The Rust community’s crate registry
 https://crates.io/crates/lngcnv
 
 # USAGE
-![help-languages](https://i.postimg.cc/3JY93Sp9/help-languages.png)
+![help-languages]()
 
 # EXAMPLES
 ![ipalat-ortque](https://i.postimg.cc/yxWZH7yJ/ipalat-ortque.png)
