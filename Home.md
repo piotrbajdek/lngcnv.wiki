@@ -89,7 +89,7 @@ The Rust community’s crate registry
 https://crates.io/crates/lngcnv
 
 # USAGE
-![help]()
-![languages]()
+![help](https://i.postimg.cc/jjgmMrcZ/help.png)
+![languages](https://i.postimg.cc/L8q1Jt75/languages.png)
 # EXAMPLES
-![ipalat]()
+![ipalat](https://i.postimg.cc/HLddqHQm/ipalat.png)
