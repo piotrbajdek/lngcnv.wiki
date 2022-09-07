@@ -12,8 +12,6 @@ The program's source code and all linguistic algorithms are created entirely fro
 
 Use [Charis SIL](https://software.sil.org/charis/download/), [Doulos SIL](https://software.sil.org/doulos/download/), or [Gentium Plus](https://software.sil.org/gentium/download/) font for good rendering of characters of the International Phonetic Alphabet (see [1](https://www.internationalphoneticassociation.org/IPAcharts/inter_chart_2018/IPA_2018.html), [2](https://ipahelp.languagetechnology.org/), [3](https://en.wikipedia.org/wiki/IPA_vowel_chart_with_audio), [4](https://en.wikipedia.org/wiki/IPA_pulmonic_consonant_chart_with_audio)).
 
-<iframe src="https://github.com/sponsors/piotrbajdek/card" title="Sponsor piotrbajdek" height="225" width="600" style="border: 0;"></iframe>
-
 # SUPPORTED LANGUAGES
 
 **1. English:** pronunciation & orthography
